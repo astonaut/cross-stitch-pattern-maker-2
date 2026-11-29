@@ -61,3 +61,18 @@ binding = "CF_VERSION_METADATA"
 [env.production.vars]
 NEXT_PUBLIC_SITE_URL = "https://prj-2c1e6bc3-4e4-cross-stitch-pa.shipsite-preview.dev"
 SHIPSITE_ENVIRONMENT = "production"
+
+[[env.preview.d1_databases]]
+binding = "DB"
+database_name = "stitch-2c1e6bc3-preview"
+database_id = "a2c08255-7014-4a4b-a295-80560ed8397d"
+
+[[env.production.d1_databases]]
+binding = "DB"
+database_name = "stitch-2c1e6bc3-production"
+database_id = "27a2b4d8-cf83-4229-a2bc-f33396f69eab"
+
+[env.production.triggers]
+crons = ["15 2 * * *"]
+[env.preview.triggers]
+crons = ["35 2 * * *"]

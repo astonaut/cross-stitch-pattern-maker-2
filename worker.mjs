@@ -1,3 +1,4 @@
+import {serveApi,cleanExpired} from './backend/api.mjs';
 // CSP script-src (CSP_SCRIPT_SRC wrangler var):
 //   unset / anything else -> no script-src of either kind (the default). The
 //                            enforced header still carries base-uri,
@@ -111,9 +112,13 @@ export function cacheControlFor(pathname, status) {
 }
 
 export default {
+  async scheduled(_event,env,ctx){ctx.waitUntil(cleanExpired(env.DB))},
   async fetch(request, env) {
     const secureUrl = httpsRedirectFor(request.url);
     if (secureUrl) return new Response(null, { status: httpsRedirectStatus(request.method), headers: { Location: secureUrl, "Cache-Control": "public, max-age=3600" } });
+    const url = new URL(request.url);
+    if (url.pathname.startsWith('/api/')) return serveApi(request, env, url.pathname);
+    if (['GET','HEAD'].includes(request.method) && ['/about','/pricing','/privacy','/terms','/contact'].includes(url.pathname)) {url.pathname+='/';return new Response(null,{status:308,headers:{Location:url.href,...(env.SHIPSITE_ENVIRONMENT==='preview'?{'X-Robots-Tag':'noindex, nofollow'}:{})}})}
     const response = await env.ASSETS.fetch(request);
     const headers = new Headers(response.headers);
     const cacheControl = cacheControlFor(new URL(request.url).pathname, response.status);
@@ -127,6 +132,7 @@ export default {
     // names an honest type and the 404 stays diagnosable as a 404.
     if (!headers.has("Content-Type")) headers.set("Content-Type", "text/plain; charset=utf-8");
     const preview = env.SHIPSITE_ENVIRONMENT === "preview";
+    if (preview) headers.set("X-Robots-Tag","noindex, nofollow");
     headers.set("Content-Security-Policy", `base-uri 'self'; object-src 'none'; frame-src 'self' https://www.youtube-nocookie.com; frame-ancestors ${preview ? "https://shipsite.ai https://www.shipsite.ai" : "'none'"}; form-action 'self' https://accounts.google.com https://connect.stripe.com`);
     headers.set("Strict-Transport-Security", "max-age=31536000; includeSubDomains; preload");
     headers.set("X-Content-Type-Options", "nosniff");

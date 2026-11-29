@@ -1,0 +1,5 @@
+import type {PageContent,PageSection} from '../../lib/content';
+import type {UiStrings} from '../../lib/ui-strings';
+export function Text({s}:{s:string}){return <>{s.split(/(\[[^\]]+\]\([^)]+\))/g).map((part,i)=>{const m=/^\[([^\]]+)\]\(([^)]+)\)$/.exec(part);return m?<a key={i} href={m[2]}>{m[1]}</a>:part})}</>}
+export function Body({s}:{s:PageSection}){return <><p><Text s={s.body}/></p>{s.items?.map(i=><div key={i.title}><h3>{i.title}</h3><p><Text s={i.body}/></p></div>)}{s.steps&&<ol>{s.steps.map(i=><li key={i.title}><strong>{i.title}</strong><p><Text s={i.body}/></p></li>)}</ol>}{s.image&&<figure><img src={s.image.src} alt={s.image.alt} loading="lazy"/>{s.image.caption&&<figcaption>{s.image.caption}</figcaption>}</figure>}</>}
+export function Questions({content,u}:{content:PageContent;u:UiStrings}){return content.faq?.length?<section className="questions"><h2>{u.questions}</h2>{content.faq.map(q=><details key={q.question}><summary>{q.question}</summary><p><Text s={q.answer}/></p></details>)}</section>:null}

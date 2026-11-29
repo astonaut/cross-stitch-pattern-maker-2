@@ -1,0 +1,4 @@
+import type {Proof} from '../../components/stitch/ProofView';
+import type {Settings} from './job';
+export type Draft={proof:Proof;settings:Settings;file:File|null};
+export async function draftStore(action:'get'|'put'|'delete',value?:Draft):Promise<Draft|undefined>{const db=await new Promise<IDBDatabase>((resolve,reject)=>{const r=indexedDB.open('stitch-proof-library',1);r.onupgradeneeded=()=>r.result.createObjectStore('drafts');r.onsuccess=()=>resolve(r.result);r.onerror=()=>reject(r.error);r.onblocked=()=>reject(Error('blocked'))});try{return await new Promise<Draft|undefined>((resolve,reject)=>{const tx=db.transaction('drafts',action==='get'?'readonly':'readwrite'),store=tx.objectStore('drafts');const r=action==='get'?store.get('current'):action==='put'?store.put(value,'current'):store.delete('current');tx.oncomplete=()=>resolve(action==='get'?r.result:undefined);tx.onerror=tx.onabort=()=>reject(tx.error??Error('storage'))})}finally{db.close()}}
