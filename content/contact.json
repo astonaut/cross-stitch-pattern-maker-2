@@ -1,0 +1,24 @@
+{
+  "title": "Cross Stitch Pattern Maker Support",
+  "description": "Send a message about a chart, a billing question, or your project data.",
+  "h1": "Contact Support",
+  "heroText": "Write to us using the form below.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "chart-help",
+      "title": "Chart help",
+      "body": "If a result looks wrong, tell us what kind of photo you used, what you expected, and what you saw instead. For a feature request, tell us what you were trying to do in the [photo tool](/)."
+    },
+    {
+      "id": "account-help",
+      "title": "Billing and privacy",
+      "body": "Include your order reference for a billing question, or describe the data you want corrected or deleted. See the [privacy policy](/privacy/) for how we handle messages."
+    },
+    {
+      "id": "support-scope",
+      "title": "What to leave out",
+      "body": "Please don’t include passwords, card details, or private photos. We can help with the chart, not identify or match physical thread from a photograph."
+    }
+  ]
+}

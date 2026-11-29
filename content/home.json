@@ -1,0 +1,143 @@
+{
+  "title": "Cross Stitch Pattern Maker From Photo | Free",
+  "description": "Use Cross Stitch Pattern Maker to turn a photo into a free chart you can review and print without an account.",
+  "h1": "Cross Stitch Pattern Maker",
+  "heroText": "Cross Stitch Pattern Maker turns your photo into a stitch grid in your browser. Make and print your pattern free without an account.",
+  "ctas": [
+    {
+      "label": "Make my pattern",
+      "href": "/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "sizing",
+      "title": "Size your design",
+      "body": "Start with the finished size you want to stitch, rather than the size of the photo on your screen.",
+      "steps": [
+        {
+          "title": "Count the stitches",
+          "body": "Fabric count tells you how many stitches fit in an inch. On 14-count Aida, a design five inches wide takes 70 stitches across when you stitch one cross per square."
+        },
+        {
+          "title": "Budget your colors",
+          "body": "Set a color limit that suits the project. A smaller palette can make a simple silhouette easier to work, but it may blend together nearby shades in a face or pet’s coat."
+        }
+      ]
+    },
+    {
+      "id": "cleanup",
+      "title": "Review individual stitches",
+      "body": "Confetti stitches are isolated stitches that break up a patch of another color. Some are worth keeping.",
+      "steps": [
+        {
+          "title": "Compare the change",
+          "body": "Before accepting a cleanup suggestion, inspect the marked square and compare its old and new floss codes. A tiny glint in an eye can carry more detail than a stray speck in a plain background."
+        },
+        {
+          "title": "Keep what works",
+          "body": "Accept changes one at a time. If a change takes away a feature you meant to keep, undo cleanup for that square and check how it reads against the surrounding stitches."
+        }
+      ]
+    },
+    {
+      "id": "printing",
+      "title": "Read the paper chart",
+      "body": "The printable chart reflects the version you’re looking at, including stitches you restored.",
+      "steps": [
+        {
+          "title": "Match symbol to thread",
+          "body": "Use the symbol legend to look up the floss code for a square. The symbols distinguish shades even in black and white, where similar thread colors may look identical on paper."
+        },
+        {
+          "title": "Check before starting",
+          "body": "Look at similar symbols on the printed sheet before counting your first row. Thread matches are approximate, so compare nearby shades in person if their contrast matters. If you’re shopping for thread, [DMC’s embroidery floss catalog](https://www.dmc.com/US/en/products/mouline-stranded-thread) distinguishes standard cotton floss from specialty lines."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Can I keep projects for another device?",
+      "answer": "Yes, with a [project storage plan](/pricing/) you can return to a saved grid on a different device."
+    },
+    {
+      "question": "Can I use a photo I found online?",
+      "answer": "Use only photos you have the right to use. Check the [photo use terms](/terms/) and the [U.S. Copyright Office’s guide to Title 17](https://www.copyright.gov/title17/) for copyright rules."
+    },
+    {
+      "question": "Does the tool draw patterns from scratch?",
+      "answer": "No. Read [what the photo tool is for](/about/) before choosing a starting image."
+    },
+    {
+      "question": "What happens to my photo?",
+      "answer": "Your original photo stays on your device. See [how saved project data is handled](/privacy/)."
+    },
+    {
+      "question": "Where can I report a chart problem?",
+      "answer": "Use the [chart support form](/contact/) and tell us where the problem appears."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "name": "Cross Stitch Pattern Maker",
+        "url": "https://site.example/",
+        "applicationCategory": "DesignApplication",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Can I keep projects for another device?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes, with a project storage plan you can return to a saved grid on a different device."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I use a photo I found online?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Use only photos you have the right to use. Check the photo use terms and the U.S. Copyright Office’s guide to Title 17 for copyright rules."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does the tool draw patterns from scratch?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Read what the photo tool is for before choosing a starting image."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What happens to my photo?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Your original photo stays on your device. See how saved project data is handled."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Where can I report a chart problem?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Use the chart support form and tell us where the problem appears."
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "name": "Cross Stitch Pattern Maker",
+  "short_name": "Cross Stitch Pattern Mak",
+  "description": "Turn a photo into a printable stitch chart. Review individual changes and print the full chart and thread key in your browser.",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#f3bbc8",
+  "theme_color": "#f3bbc8",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "type": "image/svg+xml",
+      "sizes": "any"
+    }
+  ]
+}

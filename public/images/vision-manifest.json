@@ -1,0 +1,121 @@
+{
+  "version": 1,
+  "updatedAt": "2026-11-29T12:53:31.626Z",
+  "assets": {
+    "/images/cloth.jpg": {
+      "path": "/images/cloth.jpg",
+      "width": 867,
+      "height": 1300,
+      "orientation": "portrait",
+      "dominantColors": [],
+      "contentDescription": "Close view of white embroidered lace fabric with repeating openwork and raised floral and geometric patterns over a tan backing.",
+      "subjectTags": [
+        "fabric",
+        "lace",
+        "embroidery",
+        "textile",
+        "pattern"
+      ],
+      "composition": "texture",
+      "textDensity": "none",
+      "qualityScore": 88,
+      "suitableRoles": [
+        "atmospheric-background",
+        "section-media",
+        "gallery-media",
+        "decorative-texture"
+      ],
+      "usage": "page",
+      "annotator": "vlm",
+      "annotatedAt": "2026-11-29T12:53:31.626Z",
+      "sourceEtag": "30140fde8a05b734131fb6a23bc265da"
+    },
+    "/images/detail.jpg": {
+      "path": "/images/detail.jpg",
+      "width": 975,
+      "height": 1300,
+      "orientation": "portrait",
+      "dominantColors": [],
+      "contentDescription": "Colorful cross-stitch embroidery in a hoop shows a partially completed patterned motif on white fabric.",
+      "subjectTags": [
+        "embroidery",
+        "cross-stitch",
+        "hoop",
+        "fabric",
+        "stitches",
+        "pattern"
+      ],
+      "composition": "full-scene",
+      "textDensity": "none",
+      "qualityScore": 86,
+      "suitableRoles": [
+        "hero-subject",
+        "section-media",
+        "gallery-media"
+      ],
+      "usage": "page",
+      "annotator": "vlm",
+      "annotatedAt": "2026-11-29T12:53:31.626Z",
+      "sourceEtag": "ad49dc1dd5499deeb3d5dd5a511a9685"
+    },
+    "/images/floss.jpg": {
+      "path": "/images/floss.jpg",
+      "width": 1880,
+      "height": 1253,
+      "orientation": "landscape",
+      "dominantColors": [],
+      "contentDescription": "An open organizer holds embroidery floss wound on bobbins in compartments arranged by a range of colors.",
+      "subjectTags": [
+        "embroidery",
+        "floss",
+        "thread",
+        "organizer",
+        "colors",
+        "craft"
+      ],
+      "composition": "full-scene",
+      "textDensity": "none",
+      "qualityScore": 92,
+      "suitableRoles": [
+        "hero-subject",
+        "section-media",
+        "gallery-media"
+      ],
+      "usage": "page",
+      "annotator": "vlm",
+      "annotatedAt": "2026-11-29T12:53:31.626Z",
+      "sourceEtag": "8238f463de2284a2a27a034c07062b80"
+    },
+    "/images/hoop.jpg": {
+      "path": "/images/hoop.jpg",
+      "width": 1733,
+      "height": 1300,
+      "orientation": "landscape",
+      "dominantColors": [],
+      "contentDescription": "Hands guide a needle and pink thread through fabric stretched in an embroidery hoop, surrounded by stitched motifs and craft supplies.",
+      "subjectTags": [
+        "embroidery",
+        "hands",
+        "hoop",
+        "needle",
+        "thread",
+        "craft"
+      ],
+      "composition": "full-scene",
+      "textDensity": "none",
+      "qualityScore": 90,
+      "suitableRoles": [
+        "hero-subject",
+        "section-media",
+        "gallery-media"
+      ],
+      "usage": "page",
+      "annotator": "vlm",
+      "annotatedAt": "2026-11-29T12:53:31.626Z",
+      "sourceEtag": "ed7fb1f69221632bddc2fcf826d2bbde"
+    }
+  },
+  "vision": {
+    "lastVlmSuccessAt": "2026-11-29T12:53:31.626Z"
+  }
+}

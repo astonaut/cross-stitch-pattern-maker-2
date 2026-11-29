@@ -1,0 +1,753 @@
+{
+  "title": "Cross Stitch Pattern Maker",
+  "description": "Turn a photo into a printable stitch chart. Review individual changes and print the full chart and thread key in your browser.",
+  "brandName": "Cross Stitch Pattern Maker",
+  "domain": "cross-stitch-pattern-maker-2.shipsite-preview.dev",
+  "language": "en",
+  "locales": [],
+  "routes": [
+  {
+    "path": "/",
+    "contentKey": "home",
+    "title": "Cross Stitch Pattern Maker From Photo | Free",
+    "description": "Use Cross Stitch Pattern Maker to turn a photo into a free chart you can review and print without an account.",
+    "index": true,
+    "canonical": "/",
+    "navLabel": "Pattern Maker",
+    "role": "home",
+    "routeArchetype": "home_tool",
+    "indexPolicy": "index",
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": null,
+    "coverageMode": "direct_screen",
+    "representativeScreenId": null,
+    "designIrHash": null,
+    "requiredStates": [
+      "empty",
+      "selected_or_uploaded",
+      "processing",
+      "success",
+      "validation_error",
+      "runtime_error",
+      "reset"
+    ],
+    "requiredActions": [
+      "select_or_upload",
+      "preview_source",
+      "start_or_confirm_processing",
+      "preview_result",
+      "download",
+      "replace_or_reset"
+    ],
+    "copyContractRef": "copy:14a7e7e0bd29e460092ff28d6b8493cc93b15632afa2a7dbf34e42b6107f1585",
+    "verdict": "not_applicable",
+    "publicExposure": true,
+    "lastModified": "2026-11-29"
+  },
+  {
+    "path": "/pricing/",
+    "contentKey": "pricing",
+    "title": "Cross Stitch Pattern Maker Pricing",
+    "description": "Compare plans for returning to stitch projects and organizing saved chart versions.",
+    "index": true,
+    "canonical": "/pricing/",
+    "navLabel": "Pricing",
+    "role": "pricing",
+    "routeArchetype": "pricing",
+    "indexPolicy": "index",
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/pricing/",
+    "coverageMode": "direct_screen",
+    "representativeScreenId": null,
+    "designIrHash": "87af3a4b705a6f3c36cd7c08cb118c635f51ca34c69ee167c6fcaad862d08d50",
+    "requiredStates": [
+      "plans_ready",
+      "checkout_unavailable_or_removed"
+    ],
+    "requiredActions": [
+      "inspect_plan_limits",
+      "select_plan_or_contact"
+    ],
+    "copyContractRef": "copy:7e362cebb9748502ab6a991debf436eaa14d0a6631820fbcd7dd7e89ad38632a",
+    "verdict": "not_applicable",
+    "publicExposure": true,
+    "lastModified": "2026-11-29"
+  },
+  {
+    "path": "/about/",
+    "contentKey": "about",
+    "title": "About Cross Stitch Pattern Maker",
+    "description": "Find out who runs the photo-to-chart tool and what it is designed to do.",
+    "index": false,
+    "canonical": "/about/",
+    "navLabel": "About",
+    "role": "about",
+    "routeArchetype": "article_guide",
+    "indexPolicy": "noindex",
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/about/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "e28c2ffd08783b3e48879dc29127645663a2d64c228bdf5d918612afd1915884",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_context",
+      "follow_contextual_cta"
+    ],
+    "copyContractRef": "copy:f7c11a1e21e643bf5231cb8c54efacf4b4c5c4b1f60fff7dc385dd1c38b93c7c",
+    "verdict": "not_applicable",
+    "publicExposure": true,
+    "lastModified": "2026-11-29"
+  },
+  {
+    "path": "/contact/",
+    "contentKey": "contact",
+    "title": "Cross Stitch Pattern Maker Support",
+    "description": "Send a message about a chart, a billing question, or your project data.",
+    "index": false,
+    "canonical": "/contact/",
+    "navLabel": "Contact Support",
+    "role": "contact",
+    "routeArchetype": "article_guide",
+    "indexPolicy": "noindex",
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/contact/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "d518dad2eab604db22a5e8f10d8f40f0b6b90998bffac52b1380f642da9c1840",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_context",
+      "follow_contextual_cta"
+    ],
+    "copyContractRef": "copy:2a83ee2750ffc95ac12cf99f847951a7babf7cc1924b0bed2abd6bbfd8dc0a63",
+    "verdict": "not_applicable",
+    "publicExposure": true,
+    "lastModified": "2026-11-29"
+  },
+  {
+    "path": "/privacy/",
+    "contentKey": "privacy",
+    "title": "Cross Stitch Pattern Maker Privacy Policy",
+    "description": "See how photos, saved grids, payments, and support messages are handled.",
+    "index": false,
+    "canonical": "/privacy/",
+    "navLabel": "Privacy",
+    "role": "legal",
+    "routeArchetype": "legal",
+    "indexPolicy": "noindex",
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/privacy/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "7b945b509a660548178c42f5610ac679f089e6f65bed70a2ccac12b1787c1b0c",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_document",
+      "return_to_product"
+    ],
+    "copyContractRef": "copy:065e60688ed286e7dba5597ce4fd90e74146ce16eef8488a25a3d465c5044fb9",
+    "verdict": "not_applicable",
+    "publicExposure": true,
+    "lastModified": "2026-11-29"
+  },
+  {
+    "path": "/terms/",
+    "contentKey": "terms",
+    "title": "Cross Stitch Pattern Maker Terms and Billing",
+    "description": "Read the terms for using your photos, thread references, and paid project features.",
+    "index": false,
+    "canonical": "/terms/",
+    "navLabel": "Terms and Billing",
+    "role": "legal",
+    "routeArchetype": "legal",
+    "indexPolicy": "noindex",
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/terms/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "7a4c974b5a69973c2aef675335dabfa84bc59c11c299c99d55965b4bc99fa7ac",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_document",
+      "return_to_product"
+    ],
+    "copyContractRef": "copy:a02f608f639b3c7b742228328ea0028f06d66a6c366d0462086596f61dcb428e",
+    "verdict": "not_applicable",
+    "publicExposure": true,
+    "lastModified": "2026-11-29"
+  }
+],
+  "nav": [
+  {
+    "label": "Pattern Maker",
+    "href": "/"
+  },
+  {
+    "label": "Pricing",
+    "href": "/pricing/"
+  }
+],
+  "navGroups": [],
+  "navMore": [],
+  "design": {
+  "background": "#f3bbc8",
+  "surface": "#ffffff",
+  "text": "#301724",
+  "accent": "#801841",
+  "font": "system-ui, sans-serif"
+},
+  "visual": {
+  "sectionSequence": [],
+  "density": "comfortable",
+  "motion": "responsive",
+  "motionMotifs": [],
+  "typeScale": 1.35,
+  "headingWeight": 750,
+  "headingCase": "none",
+  "contentMeasure": 72,
+  "maxWidth": 1200,
+  "colors": {
+    "background": "#f3bbc8",
+    "surface": "#ffffff",
+    "text": "#301724",
+    "accent": "#801841",
+    "secondary": "#654653",
+    "gradient": {
+      "angle": 165,
+      "from": "#e5a7b8",
+      "to": "#d18aa0"
+    },
+    "font": "'Public Sans', sans-serif",
+    "headingFont": "'Epilogue', sans-serif"
+  },
+  "variantDefaults": {},
+  "aestheticDirection": "",
+  "customDialect": {
+    "space": {
+      "related": 0.8,
+      "group": 1.1,
+      "section": 1.2
+    },
+    "textureOpacity": 0
+  },
+  "firstScreenBrief": "",
+  "brandVoice": {
+    "headline": "Keep the stitch that matters",
+    "lede": "Turn a photo into a counted chart and check each suggested stitch before printing."
+  },
+  "signatureObject": "",
+  "subjectInventory": []
+},
+  "composition": {
+  "root": {
+    "type": "shell",
+    "children": [
+      {
+        "type": "nav"
+      },
+      {
+        "type": "hero"
+      },
+      {
+        "type": "tool",
+        "variant": "Single-coordinate proof frame",
+        "capability": "stitch-proof"
+      },
+      {
+        "type": "steps",
+        "source": "sizing"
+      },
+      {
+        "type": "steps",
+        "source": "cleanup"
+      },
+      {
+        "type": "steps",
+        "source": "printing"
+      },
+      {
+        "type": "faq"
+      },
+      {
+        "type": "footer"
+      }
+    ]
+  }
+},
+  "routeCompositions": {
+  "/pricing/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "hero"
+        },
+        {
+          "type": "cards",
+          "source": "plans"
+        },
+        {
+          "type": "table",
+          "source": "comparison",
+          "mobilePresentation": "cards"
+        },
+        {
+          "type": "prose",
+          "source": "trust"
+        },
+        {
+          "type": "faq"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/about/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "hero"
+        },
+        {
+          "type": "steps",
+          "source": "method"
+        },
+        {
+          "type": "prose",
+          "source": "scope"
+        },
+        {
+          "type": "prose",
+          "source": "ownership"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/contact/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "hero"
+        },
+        {
+          "type": "actions",
+          "variant": "Working message form with delivery status"
+        },
+        {
+          "type": "prose",
+          "source": "chart-help"
+        },
+        {
+          "type": "prose",
+          "source": "account-help"
+        },
+        {
+          "type": "prose",
+          "source": "support-scope"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/privacy/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "hero"
+        },
+        {
+          "type": "prose",
+          "source": "local"
+        },
+        {
+          "type": "prose",
+          "source": "accounts"
+        },
+        {
+          "type": "prose",
+          "source": "statistics"
+        },
+        {
+          "type": "prose",
+          "source": "requests"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/terms/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "hero"
+        },
+        {
+          "type": "prose",
+          "source": "photo-rights"
+        },
+        {
+          "type": "prose",
+          "source": "thread"
+        },
+        {
+          "type": "prose",
+          "source": "billing"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  }
+},
+  "capabilities": [],
+  "toolSpecs": [
+  {
+    "id": "stitch-proof",
+    "title": "Make my pattern",
+    "jtbd": "Turn a photo into a stitch grid using finished size, fabric count, and a color limit, let users preview, accept, and undo individual cleanup changes, and print the current grid with a symbol-to-floss-code legend.",
+    "inputs": [
+      {
+        "id": "photo",
+        "kind": "file",
+        "label": "Choose photo",
+        "required": true,
+        "typical": {
+          "kind": "photo",
+          "profile": "A 12 MP JPEG phone portrait, 3–6 MB"
+        }
+      },
+      {
+        "id": "width",
+        "kind": "number",
+        "label": "Finished width (in)",
+        "required": true
+      },
+      {
+        "id": "count",
+        "kind": "number",
+        "label": "Fabric count",
+        "required": true
+      },
+      {
+        "id": "colors",
+        "kind": "number",
+        "label": "Color limit",
+        "required": true
+      }
+    ],
+    "output": {
+      "label": "Your stitch chart",
+      "description": "Numbered zoomable grid, dimensions, used colors, reversible coordinate-level suggestions and a printable paginated symbol key for the current revision."
+    },
+    "acceptance": [
+      {
+        "id": "single-shade",
+        "given": {
+          "width": "5",
+          "count": "14",
+          "colors": "2"
+        },
+        "expect": [
+          {
+            "kind": "contains",
+            "value": "70 × 70"
+          },
+          {
+            "kind": "contains",
+            "value": "1 color"
+          }
+        ],
+        "files": {
+          "photo": {
+            "name": "swatch.png",
+            "mimeType": "image/png",
+            "base64": "iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+jRZkAAAAASUVORK5CYII="
+          }
+        }
+      }
+    ],
+    "execution": "client",
+    "privacy": "in-browser",
+    "privacyNote": "Your photo and free chart stay on this device."
+  }
+],
+  "runtimeRequirements": {"requiresCapability":true,"requiredCapabilityOperations":[],"toolPromises":["Turn a photo into a stitch grid using finished size, fabric count, and a color limit, let users preview, accept, and undo individual cleanup changes, and print the current grid with a symbol-to-floss-code legend."],"requiresAuth":true,"requiresBilling":false},
+  "publicSalesAllowed": false,
+  "freeFirstLaunch": {"reason":"no_domain","deferred":["own_domain","google_sign_in","payment_platform"]},
+  "runtimePrivacy": {"analytics":"aggregate","requiresConsent":false},
+  "demandSelectionHash": "f91a702f7a2b87e74a723ea7d01c60801d17e2eea4a59635e113d09fc6368986",
+  "assetPlan": [
+  {
+    "path": "/images/hoop.jpg",
+    "subject": "Hands stitching fabric in a hoop",
+    "purpose": "",
+    "alt": "Hands stitching fabric held in a hoop",
+    "source": "https://images.pexels.com/photos/40329290/pexels-photo-40329290.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "sourcePage": "https://www.pexels.com/photo/close-up-of-hand-embroidery-in-progress-40329290/",
+    "license": "pexels-license",
+    "attribution": "Natalya Rostun via Pexels",
+    "kind": "decorative",
+    "role": "hero-subject",
+    "route": "/",
+    "sectionId": null,
+    "recordKey": null,
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null,
+    "treatment": ""
+  },
+  {
+    "path": "/images/cloth.jpg",
+    "subject": "Countable embroidery cloth",
+    "purpose": "",
+    "alt": "Close view of embroidery fabric",
+    "source": "https://images.pexels.com/photos/35993316/pexels-photo-35993316.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "sourcePage": "https://www.pexels.com/photo/intricate-white-lace-fabric-texture-closeup-35993316/",
+    "license": "pexels-license",
+    "attribution": "Nati via Pexels",
+    "kind": "decorative",
+    "role": "section-media",
+    "route": "/",
+    "sectionId": "sizing",
+    "recordKey": null,
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null,
+    "treatment": ""
+  },
+  {
+    "path": "/images/detail.jpg",
+    "subject": "Detail of a stitched motif",
+    "purpose": "",
+    "alt": "Individual stitches in an embroidered motif",
+    "source": "https://images.pexels.com/photos/33385196/pexels-photo-33385196.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "sourcePage": "https://www.pexels.com/photo/vibrant-peacock-feather-cross-stitch-embroidery-33385196/",
+    "license": "pexels-license",
+    "attribution": "Olha Krutii via Pexels",
+    "kind": "decorative",
+    "role": "section-media",
+    "route": "/",
+    "sectionId": "cleanup",
+    "recordKey": null,
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null,
+    "treatment": ""
+  },
+  {
+    "path": "/images/floss.jpg",
+    "subject": "Selecting floss shades",
+    "purpose": "",
+    "alt": "Embroidery threads in different shades",
+    "source": "https://images.pexels.com/photos/7523526/pexels-photo-7523526.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "sourcePage": "https://www.pexels.com/photo/close-up-of-colorful-threads-7523526/",
+    "license": "pexels-license",
+    "attribution": "Melike B via Pexels",
+    "kind": "decorative",
+    "role": "section-media",
+    "route": "/",
+    "sectionId": "printing",
+    "recordKey": null,
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null,
+    "treatment": ""
+  },
+  {
+    "path": "/images/entities/cloud-projects.svg",
+    "subject": "Cloud projects",
+    "purpose": "",
+    "alt": "Cloud projects",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "cloud-projects",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/versions-per-project.svg",
+    "subject": "Versions per project",
+    "purpose": "",
+    "alt": "Versions per project",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "versions-per-project",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/storage.svg",
+    "subject": "Storage",
+    "purpose": "",
+    "alt": "Storage",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "storage",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/version-bundles-per-month.svg",
+    "subject": "Version bundles per month",
+    "purpose": "",
+    "alt": "Version bundles per month",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "version-bundles-per-month",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/projects-per-bundle.svg",
+    "subject": "Projects per bundle",
+    "purpose": "",
+    "alt": "Projects per bundle",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "projects-per-bundle",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/maximum-bundle-size.svg",
+    "subject": "Maximum bundle size",
+    "purpose": "",
+    "alt": "Maximum bundle size",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "maximum-bundle-size",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  }
+],
+  "recipeCss": ":root{--background:#F3BBC8;--surface:#FFFFFF;--text:#301724;--accent:#801841;--secondary:#654653;--unit:8px}*{box-sizing:border-box}body{margin:0;color:var(--text);font:17px/1.55 'Public Sans',sans-serif;background:var(--surface)}.container{max-width:1200px;margin:auto;padding-inline:clamp(16px,4vw,32px)}h1,h2,h3{font-family:Epilogue,sans-serif;text-wrap:balance}h1{font-size:clamp(38px,5.3vw,76px);line-height:1.02;letter-spacing:-.055em}h2{font-size:32px}h3{font-size:22px}p,li{max-width:72ch;text-wrap:pretty}small,label{font-size:15px}.stage{background:var(--background)}button,input,select{font:inherit;border-radius:6px;min-height:48px}button{padding:8px 20px;background:var(--accent);color:white;border:0}button:hover{background:#661131}button:active{background:#480922}button:disabled,button[aria-disabled=true]{background:#D6A8B8;color:#442332}input,select{border:2px solid var(--secondary);padding:8px}a{color:inherit;text-underline-offset:3px}:focus-visible{outline:3px solid #801841;outline-offset:3px}table{font-variant-numeric:tabular-nums}th,td{text-align:left;padding:12px}.reading{max-width:72ch;margin-inline:auto}@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}",
+  "qualityContractVersion": "site-factory-v2.1@2.1.0",
+  "runtimeCapabilityTruth": {
+  "executableCapabilityIds": [
+    "stitch-proof"
+  ],
+  "authE2E": false,
+  "billingE2E": false,
+  "backendMode": "WORKER_REQUIRED"
+},
+  "fontLinks": ["https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;700&display=swap","https://fonts.googleapis.com/css2?family=Epilogue:wght@400;700&display=swap"],
+  "ogImage": "/images/hoop.jpg",
+  "brandLogo": "/brand/logo.svg",
+  "footerGroups": [
+  {
+    "title": "Pattern making",
+    "links": [
+      {
+        "label": "Pattern Maker",
+        "href": "/"
+      },
+      {
+        "label": "Pricing",
+        "href": "/pricing/"
+      },
+      {
+        "label": "About",
+        "href": "/about/"
+      }
+    ]
+  },
+  {
+    "title": "Help and policies",
+    "links": [
+      {
+        "label": "Contact Support",
+        "href": "/contact/"
+      },
+      {
+        "label": "Privacy",
+        "href": "/privacy/"
+      },
+      {
+        "label": "Terms and Billing",
+        "href": "/terms/"
+      }
+    ]
+  }
+],
+  "footerNote": "An independent site, not affiliated with thread manufacturers."
+}

@@ -1,0 +1,24 @@
+{
+  "title": "About Cross Stitch Pattern Maker",
+  "description": "Find out who runs the photo-to-chart tool and what it is designed to do.",
+  "h1": "About Cross Stitch Pattern Maker",
+  "heroText": "For stitchers who already have a photo in mind and want a counted chart they can work from.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "method",
+      "title": "From photo to paper",
+      "body": "The [photo tool](/) reads the image in your browser and turns it into squares with thread references you can take to the fabric store."
+    },
+    {
+      "id": "scope",
+      "title": "What we leave out",
+      "body": "The tool is for working from a photo, not drawing on a blank grid or tracking the stitches you’ve finished."
+    },
+    {
+      "id": "ownership",
+      "title": "Who runs it",
+      "body": "Cross Stitch Pattern Maker is an independent site run by its owner. Use the [support form](/contact/) to send feedback on the chart-making process."
+    }
+  ]
+}
