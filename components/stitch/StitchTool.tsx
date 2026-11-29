@@ -4,7 +4,7 @@ import {ProofView,type Proof} from './ProofView';
 import {runJob,type Settings} from '../../lib/stitch/job';
 import {draftStore} from '../../lib/stitch/draft';
 import type {UiStrings} from '../../lib/ui-strings';
-const defaults:Settings={width:5,count:14,colors:2,x:50,y:50,zoom:1};
+const defaults:Settings={width:5,count:14,colors:16,x:50,y:50,zoom:1};
 type Source={file:File;url:string;image:HTMLImageElement};
 export function StitchTool({u}:{u:UiStrings}){
  const [s,setS]=useState(defaults),[source,src]=useState<Source|null>(null),[proof,setProof]=useState<Proof|null>(null),[phase,state]=useState('idle'),[msg,say]=useState(''),[progress,pct]=useState(0),[over,drag]=useState(false),[saved,hasSaved]=useState(false),[revision,bump]=useState(0);const input=useRef<HTMLInputElement>(null),job=useRef<AbortController|null>(null),serial=useRef(0),loadedProof=useRef<{source:Source|null;settings:Settings}>({source:null,settings:defaults});

@@ -39,7 +39,7 @@
       "Save up to 5 versions per project with 250 MB of storage",
       "Download up to 10 single-project version bundles per month, up to 25 MB each"
     ],
-    "checkout": "enabled",
+    "checkout": "disabled",
     "gross_margin_pct": 73.1
   },
   {
@@ -61,7 +61,7 @@
       "Save up to 5 versions per project with 250 MB of storage",
       "Download up to 10 single-project version bundles per month, up to 25 MB each"
     ],
-    "checkout": "enabled",
+    "checkout": "disabled",
     "gross_margin_pct": 74.9,
     "intro_offer": {
       "kind": "first_period_price",
@@ -89,7 +89,7 @@
       "Save up to 12 versions per project with 1 GB of storage",
       "Download up to 30 version bundles per month, with up to 5 projects and 50 MB per bundle"
     ],
-    "checkout": "enabled",
+    "checkout": "disabled",
     "gross_margin_pct": 85.1
   },
   {
@@ -111,7 +111,7 @@
       "Save up to 12 versions per project with 1 GB of storage",
       "Download up to 30 version bundles per month, with up to 5 projects and 50 MB per bundle"
     ],
-    "checkout": "enabled",
+    "checkout": "disabled",
     "gross_margin_pct": 83.2
   }
 ]

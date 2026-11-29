@@ -81,7 +81,7 @@ billingTitle:"Billing period",
   menu: "Menu",
   faqTitle: "Questions and answers",
   credit: "Built with ShipSite",
-"pdfPage": "Preparing page", "pdfReady": "PDF downloaded.", "pdfFailed": "The PDF could not be created. Try again.", "cancelled": "Cancelled. Your chart is unchanged.", "proof": "Your stitch chart", "cancel": "Cancel", "download": "Download PDF", "stitches": "stitches", "colorsWord": "colors", "colorView": "Color preview", "gridView": "Numbered grid", "gridZoom": "Cell size", "row": "Row", "column": "Column", "review": "Review isolated stitches", "accept": "Accept change", "skip": "Skip", "undo": "Undo change", "noMore": "No suggestions left to review.",
+"pdfPage": "Preparing page", "pdfReady": "PDF downloaded.", "pdfFailed": "The PDF could not be created. Try again.", "cancelled": "Cancelled. Your chart is unchanged.", "proof": "Your stitch chart", "cancel": "Cancel", "download": "Download PDF", "stitches": "stitches", "colorSingular":"color", "colorsWord": "colors", "colorView": "Color preview", "gridView": "Numbered grid", "gridZoom": "Cell size", "row": "Row", "column": "Column", "review": "Review isolated stitches", "accept": "Accept change", "skip": "Skip", "undo": "Undo change", "noMore": "No suggestions left to review.",
 
   // toolStart: "Start",
   // toolErrorTooLarge: "This file is over {limit}. Trim it or pick a smaller one.",
