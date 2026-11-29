@@ -7,18 +7,18 @@
   "sections": [
     {
       "id": "chart-help",
-      "title": "Chart help",
-      "body": "If a result looks wrong, tell us what kind of photo you used, what you expected, and what you saw instead. For a feature request, tell us what you were trying to do in the [photo tool](/)."
+      "title": "Help with a chart",
+      "body": "If a square in the [photo tool](/) looks wrong, include its row, column and thread code. For a print problem, tell us which PDF page you were reading and whether the same square looks right on screen."
     },
     {
       "id": "account-help",
-      "title": "Billing and privacy",
-      "body": "Include your order reference for a billing question, or describe the data you want corrected or deleted. See the [privacy policy](/privacy/) for how we handle messages."
+      "title": "Plans and privacy",
+      "body": "For a question about a planned storage tier, include its name. For a data request, describe the record you want corrected or removed. The [privacy policy](/privacy/) explains how long we keep your message."
     },
     {
       "id": "support-scope",
       "title": "What to leave out",
-      "body": "Please don’t include passwords, card details, or private photos. We can help with the chart, not identify or match physical thread from a photograph."
+      "body": "Please don’t send private photos, passwords or card details. A description of the subject and the chart settings is enough to start. We can’t identify physical thread from a photograph."
     }
   ]
 }

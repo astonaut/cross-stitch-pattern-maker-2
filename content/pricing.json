@@ -3,68 +3,39 @@
   "description": "Compare plans for returning to stitch projects and organizing saved chart versions.",
   "h1": "Cross Stitch Pattern Maker Pricing",
   "heroText": "Make a chart for one project or pick a plan for keeping several in rotation.",
-  "ctas": [
-    {
-      "label": "Choose Project Library",
-      "href": "/pricing/",
-      "primary": false,
-      "action": "checkout",
-      "product": "library"
-    },
-    {
-      "label": "Choose Annual Project Library",
-      "href": "/pricing/",
-      "primary": false,
-      "action": "checkout",
-      "product": "library-year"
-    },
-    {
-      "label": "Choose Project Archive",
-      "href": "/pricing/",
-      "primary": false,
-      "action": "checkout",
-      "product": "archive"
-    },
-    {
-      "label": "Choose Annual Project Archive",
-      "href": "/pricing/",
-      "primary": false,
-      "action": "checkout",
-      "product": "archive-year"
-    }
-  ],
+  "ctas": [],
   "sections": [
     {
       "id": "plans",
       "title": "Choose a plan",
-      "body": "",
+      "body": "Free is available now. The two project plans are coming soon; neither can be purchased today.",
       "items": [
         {
-          "title": "Free",
-          "body": "$0. [Make and print a chart](/) without an account."
+          "title": "Free — $0",
+          "body": "Make a chart, review individual stitches and download the complete PDF. Save a draft on this device."
         },
         {
-          "title": "Project Library",
-          "body": "$4.99 a month for stitchers who revisit a few projects. Recommended for working across devices."
+          "title": "Project Library — $4.99/month",
+          "body": "Keep projects in rotation across devices."
         },
         {
-          "title": "Project Library",
-          "body": "$37.43 for the first year for new customers, then $49.90 each year. Monthly equivalents: $3.12 then $4.16. Save 37% then 17% versus 12 monthly payments."
+          "title": "Project Library — $49.90/year (billed yearly); $37.43 for the first year for new customers",
+          "body": "For stitchers who work on the same projects throughout the year."
         },
         {
-          "title": "Project Archive",
-          "body": "$9.99 a month for stitchers who bundle versions from several projects."
+          "title": "Project Archive — $9.99/month",
+          "body": "Keep a larger collection and bundle versions from several projects."
         },
         {
-          "title": "Project Archive",
-          "body": "$79.99 billed yearly, equivalent to $6.67 a month. Save 33% compared with 12 monthly payments."
+          "title": "Project Archive — $79.99/year (billed yearly)",
+          "body": "For a year of building a collection across multiple projects."
         }
       ]
     },
     {
       "id": "comparison",
       "title": "Compare project storage",
-      "body": "",
+      "body": "The free draft stays in your browser. The planned tiers add private storage, not extra pages to your printed chart.",
       "table": {
         "columns": [
           "Feature",
@@ -139,22 +110,22 @@
     },
     {
       "id": "trust",
-      "title": "Checkout",
-      "body": "Secure checkout. Plans renew automatically unless canceled."
+      "title": "No payment details needed",
+      "body": "A free PDF includes all chart pages and the symbol key. You don’t need to start a subscription to take it away."
     }
   ],
   "faq": [
     {
-      "question": "Which currency am I charged in?",
-      "answer": "Prices are in US dollars. Any applicable tax is shown at checkout."
+      "question": "What currency are the planned prices in?",
+      "answer": "US dollars. The annual view shows the whole year’s price alongside its monthly equivalent, not twelve separate charges."
     },
     {
-      "question": "When does cancellation take effect?",
-      "answer": "Cancellation stops the next renewal. See [cancellation terms](/terms/) for what happens when access ends."
+      "question": "Would my chart change if I switched plans?",
+      "answer": "No. Size, fabric count, crop and color limit determine your chart. Project plans are for keeping copies of the work, not changing its colors."
     },
     {
-      "question": "How do I ask about a refund?",
-      "answer": "Use [billing support](/contact/) with your order details."
+      "question": "Where can I ask about billing?",
+      "answer": "See the [terms of service](/terms/) or send a question through [billing support](/contact/). Don’t include card details."
     }
   ],
   "schema": {

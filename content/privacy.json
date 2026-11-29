@@ -8,50 +8,50 @@
     {
       "id": "local",
       "title": "On your device",
-      "body": "Your photo, free stitch grid and print output aren’t uploaded. Closing or resetting the session clears working data; a draft you choose to save stays on your device until you clear it."
+      "body": "The [photo tool](/) reads your image, matches threads and makes the PDF in your browser. Closing the tab clears the working chart. Save draft keeps a copy here, including the photo, settings and stitch decisions. Delete draft removes that copy; it doesn’t delete PDFs you downloaded."
     },
     {
       "id": "accounts",
-      "title": "Paid account data",
-      "body": "Your original photo stays on your device. The project names and grid versions you choose to save go to private storage for account access and bundling.",
+      "title": "Planned account storage",
+      "body": "Accounts and paid project storage are not open. No project names, stitch grids or original photos are sent to an account when you make a free chart. The following policies apply when account storage opens.",
       "items": [
         {
           "title": "Project deletion",
-          "body": "We remove active data and bundles within 30 days of project or account deletion. Backup copies expire on a separate rolling schedule."
+          "body": "For stored projects, active data and bundles will be removed within 30 days of project or account deletion. Backups expire on a separate rolling schedule."
         },
         {
           "title": "Account records",
-          "body": "We use your email for sign-in and transaction notices. We clear nonessential account records within 30 days of deletion and keep required transaction records separately."
+          "body": "The account email will be used for sign-in and transaction notices. Nonessential account records will be cleared within 30 days of deletion, separately from required transaction records."
         },
         {
           "title": "Payments",
-          "body": "The checkout provider handles your payment details. We receive transaction references for account access, refunds, tax and reconciliation, and retain them as needed for tax and dispute obligations."
+          "body": "The payment provider will handle card details. Transaction references will be kept as needed for access, refunds, tax, reconciliation and disputes."
         }
       ]
     },
     {
       "id": "statistics",
       "title": "Counts and security logs",
-      "body": "We keep daily usage totals for 90 days. These counts don’t use browser storage or include photos, thread codes, account or session identifiers, or other project content.",
+      "body": "We retain daily usage totals for 90 days. These counts don’t use browser storage or include photos, thread codes, account or session identifiers, or other project content.",
       "items": [
         {
           "title": "Security logs",
-          "body": "Our hosting service may log network addresses, times and routes to prevent abuse and diagnose problems. Application logs expire after 30 days."
+          "body": "The hosting service may log network addresses, times and routes to prevent abuse and diagnose problems. Application logs expire after 30 days."
         },
         {
-          "title": "Session storage",
-          "body": "Paid sign-in uses necessary session storage. We don’t use advertising or analytics tracking cookies."
+          "title": "Browser storage",
+          "body": "Local draft storage is optional. The free tool needs no sign-in cookie, and we don’t use advertising or analytics tracking cookies."
         }
       ]
     },
     {
       "id": "requests",
       "title": "Messages and requests",
-      "body": "We use your messages and reply address to answer you, with help from our support email provider. We delete messages 90 days after closing the request unless we need to keep them by law or for an unresolved dispute.",
+      "body": "The support form sends us your message and reply address. We use them to answer your request. Messages are removed 90 days after closure unless the law or an unresolved dispute requires us to keep them.",
       "items": [
         {
           "title": "Your information",
-          "body": "Use [contact support](/contact/) to request access, correction or deletion. See the [billing terms](/terms/) for subscription information."
+          "body": "Use [contact support](/contact/) to request access, correction or deletion. The [terms of service](/terms/) explain your rights in your photos and charts."
         }
       ]
     }

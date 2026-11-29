@@ -1,18 +1,55 @@
 {
-  "title":"Terms of Service — Cross Stitch Pattern Maker",
-  "description":"Terms of Service for Cross Stitch Pattern Maker: data practices, commitments, and how to reach the operator.",
-  "h1":"Terms of Service",
-  "heroText":"This page states the terms of service for Cross Stitch Pattern Maker. Practices change only after this page is updated.",
-  "ctas":[],
-  "sections":[
-    {"id":"terms","title":"Terms","body":"By using [Cross Stitch Pattern Maker](/) you agree to these terms. If you do not agree, please stop using the site. Local chart making and printing are free. For cloud project storage, see the price, renewal, cancellation and refund information on the [pricing page](/pricing/)."},
-    {"id":"acceptable-use","title":"Acceptable use","body":"Only process photos you have the right to use. Do not use the site to infringe anyone else’s copyright, disrupt its services, evade its limits or scrape it at volume. Send copyright concerns through [contact support](/contact/)."},
-    {"id":"your-content","title":"Your content","body":"Photos, charts and settings you provide stay yours. Your original photo is processed on your device. You are responsible for the photos you provide and for how you use and share your charts."},
-    {"id":"intellectual-property","title":"Intellectual property","body":"The site’s text, design, code and images belong to its operator or licensors. You may use the charts you create for personal or commercial purposes subject to your rights in the source photo. You may not copy or resell the site itself without permission."},
-    {"id":"no-warranty","title":"No warranty","body":"The tool is provided as is, without warranties of accuracy, fitness for a particular purpose or uninterrupted availability. Screen colors and thread matches are approximate. Check the floss against the actual fabric and threads before starting."},
-    {"id":"limitation-of-liability","title":"Limitation of liability","body":"To the extent the law allows, the operator is not liable for indirect, incidental or consequential loss from using or being unable to use the site, including loss of data. Keep your original files and a copy of any chart you want to keep."},
-    {"id":"changes-to-these-terms","title":"Changes to these terms","body":"Updated terms are published on this page and apply from then on. Continuing to use the site after an update means you accept the updated terms."},
-    {"id":"non-affiliation","title":"Non-affiliation","body":"Cross Stitch Pattern Maker is independent and is not affiliated with, sponsored by or endorsed by the thread brands it references. Trademarks belong to their respective owners."}
+  "title": "Terms of Service — Cross Stitch Pattern Maker",
+  "description": "Terms of Service for Cross Stitch Pattern Maker: data practices, commitments, and how to reach the operator.",
+  "h1": "Terms of Service",
+  "heroText": "This page states the terms of service for Cross Stitch Pattern Maker. Practices change only after this page is updated.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "terms",
+      "title": "Terms",
+      "body": "By using [Cross Stitch Pattern Maker](/), you agree to these terms. If you don’t agree, please stop using the site. Making, reviewing and printing a chart is free. The [pricing page](/pricing/) describes planned account features; subscriptions are not on sale."
+    },
+    {
+      "id": "acceptable-use",
+      "title": "Acceptable use",
+      "body": "Choose a photo you have the right to use. Don’t use the site to infringe copyright, disrupt service, evade limits or scrape at volume. To report a rights concern, [contact support](/contact/) with the material in question and a way to reach you."
+    },
+    {
+      "id": "your-content",
+      "title": "Your content",
+      "body": "Your photos, charts and settings stay yours. Your original photo is processed on your own device. You are responsible for what you choose to process and how you use or share the finished chart."
+    },
+    {
+      "id": "intellectual-property",
+      "title": "Intellectual property",
+      "body": "The site’s text, design, images and software belong to the operator or its licensors. You can use the patterns you create personally or commercially, subject to your rights in the original image. You may not copy or resell the site itself without permission."
+    },
+    {
+      "id": "no-warranty",
+      "title": "No warranty",
+      "body": "The tool is provided as is, without warranties of accuracy, fitness for a particular purpose or uninterrupted availability. Thread codes are approximate matches, not a guarantee that a screen color will match a skein. Check your fabric and floss before stitching."
+    },
+    {
+      "id": "limitation-of-liability",
+      "title": "Limitation of liability",
+      "body": "To the extent the law allows, the operator is not liable for indirect, incidental or consequential loss from using or being unable to use the site, including loss of data. Keep your original photo and download a PDF of charts you want to keep."
+    },
+    {
+      "id": "changes-to-these-terms",
+      "title": "Changes to these terms",
+      "body": "Updated terms appear on this page and apply from the time they are published. If you continue using the site after an update, you accept the updated terms."
+    },
+    {
+      "id": "non-affiliation",
+      "title": "Non-affiliation",
+      "body": "Cross Stitch Pattern Maker is independent. Referenced thread brands do not sponsor, endorse or operate this site. Their trademarks belong to their respective owners."
+    }
   ],
-  "schema":{"@context":"https://schema.org","@type":"WebPage","name":"Terms of Service","dateModified":"2026-11-29"}
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Terms of Service",
+    "dateModified": "2026-11-29"
+  }
 }

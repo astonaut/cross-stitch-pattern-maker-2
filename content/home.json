@@ -14,69 +14,69 @@
     {
       "id": "sizing",
       "title": "Size your design",
-      "body": "Start with the finished size you want to stitch, rather than the size of the photo on your screen.",
+      "body": "Choose the part of the photo you want to stitch. Open Adjust crop to enlarge the subject and move it into the frame before counting squares.",
       "steps": [
         {
-          "title": "Count the stitches",
-          "body": "Fabric count tells you how many stitches fit in an inch. On 14-count Aida, a design five inches wide takes 70 stitches across when you stitch one cross per square."
+          "title": "Work from the fabric",
+          "body": "Enter the finished width in inches and the fabric count in stitches per inch. Five inches on 14-count Aida gives you 70 stitches across when you work one cross per square. The height follows the crop."
         },
         {
           "title": "Budget your colors",
-          "body": "Set a color limit that suits the project. A smaller palette can make a simple silhouette easier to work, but it may blend together nearby shades in a face or pet’s coat."
+          "body": "Start with the default limit of 16 thread colors. Lower it for a bold silhouette; raise it if two shades in a pet’s coat blend together. The chart uses fewer colors if the photo needs fewer."
         }
       ]
     },
     {
       "id": "cleanup",
       "title": "Review individual stitches",
-      "body": "Confetti stitches are isolated stitches that break up a patch of another color. Some are worth keeping.",
+      "body": "A lone stitch might be a speck in the background or the glint in an eye. The tool suggests a neighboring shade but leaves the decision to you.",
       "steps": [
         {
-          "title": "Compare the change",
-          "body": "Before accepting a cleanup suggestion, inspect the marked square and compare its old and new floss codes. A tiny glint in an eye can carry more detail than a stray speck in a plain background."
+          "title": "Find the square",
+          "body": "Locate a suggestion on the numbered grid. Compare the current and proposed thread codes at that row and column, then zoom in to see how the square sits among its neighbors."
         },
         {
-          "title": "Keep what works",
-          "body": "Accept changes one at a time. If a change takes away a feature you meant to keep, undo cleanup for that square and check how it reads against the surrounding stitches."
+          "title": "Keep or replace the thread",
+          "body": "Accept replaces just that square; Skip keeps its thread. Undo takes back the last decision. Switch to the color preview to see whether the feature still reads at a distance."
         }
       ]
     },
     {
       "id": "printing",
       "title": "Read the paper chart",
-      "body": "The printable chart reflects the version you’re looking at, including stitches you restored.",
+      "body": "Download the PDF when the grid looks right. It includes your accepted changes, not suggestions you skipped or undid.",
       "steps": [
         {
-          "title": "Match symbol to thread",
-          "body": "Use the symbol legend to look up the floss code for a square. The symbols distinguish shades even in black and white, where similar thread colors may look identical on paper."
+          "title": "Find your place on paper",
+          "body": "Large grids continue across numbered pages. Follow the printed row and column coordinates across a page break. Match each symbol to the thread code in the legend, even when you print in black and white."
         },
         {
-          "title": "Check before starting",
-          "body": "Look at similar symbols on the printed sheet before counting your first row. Thread matches are approximate, so compare nearby shades in person if their contrast matters. If you’re shopping for thread, [DMC’s embroidery floss catalog](https://www.dmc.com/US/en/products/mouline-stranded-thread) distinguishes standard cotton floss from specialty lines."
+          "title": "Compare thread before stitching",
+          "body": "A screen can suggest a shade, but can’t show how two strands look against your fabric. Compare the actual skeins in the light where you stitch. [DMC’s embroidery floss catalog](https://www.dmc.com/US/en/products/mouline-stranded-thread) distinguishes standard cotton floss from specialty lines."
         }
       ]
     }
   ],
   "faq": [
     {
-      "question": "Can I keep projects for another device?",
-      "answer": "Yes, with a [project storage plan](/pricing/) you can return to a saved grid on a different device."
+      "question": "Can I pick up my chart another day?",
+      "answer": "Choose Save draft after making a chart. Restore it in the same browser on this device. Saving again replaces the draft. Cross-device [project plans](/pricing/) aren’t available yet."
     },
     {
       "question": "Can I use a photo I found online?",
-      "answer": "Use only photos you have the right to use. Check the [photo use terms](/terms/) and the [U.S. Copyright Office’s guide to Title 17](https://www.copyright.gov/title17/) for copyright rules."
+      "answer": "Only use a photo you have permission to use. See the [photo use terms](/terms/) and the [U.S. Copyright Office’s guide to Title 17](https://www.copyright.gov/title17/)."
     },
     {
-      "question": "Does the tool draw patterns from scratch?",
-      "answer": "No. Read [what the photo tool is for](/about/) before choosing a starting image."
+      "question": "Can I start on a blank grid?",
+      "answer": "No. The [photo tool](/about/) starts with an image; its cleanup controls change individual suggested stitches, not the whole drawing."
     },
     {
       "question": "What happens to my photo?",
-      "answer": "Your original photo stays on your device. See [how saved project data is handled](/privacy/)."
+      "answer": "The original and your free chart stay on your device. You can remove a saved draft without contacting anyone. Read the [privacy policy](/privacy/) for details."
     },
     {
-      "question": "Where can I report a chart problem?",
-      "answer": "Use the [chart support form](/contact/) and tell us where the problem appears."
+      "question": "How do I report a chart problem?",
+      "answer": "Send the grid dimensions, row and column and the thread code you expected in the [support form](/contact/). You don’t need to send the photo."
     }
   ],
   "schema": {
