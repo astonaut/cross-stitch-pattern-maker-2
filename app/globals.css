@@ -9,3 +9,4 @@
 .proofColor{display:grid;place-items:center}.proof .proofColor canvas{width:100%;height:100%;max-height:174px;object-fit:contain;image-rendering:pixelated}
 
 .sample-proof i{display:inline-block;width:1em;height:1em;border:1px solid currentColor;vertical-align:middle}.instrument .primary[aria-disabled=true]:hover{background:#ebe7de;color:#494338}
+.cleanup-detail,.cleanup-detail>div{display:flex;align-items:center;justify-content:center;gap:12px}.cleanup-detail{margin:8px 0;flex-wrap:wrap;font-size:.8rem;line-height:1.35}.cleanup-detail span{display:grid;text-align:center}.cleanup-detail figcaption{text-align:left}
