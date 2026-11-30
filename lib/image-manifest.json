@@ -112,5 +112,31 @@
         "format": "webp"
       }
     ]
+  },
+  "/images/sunflower.png": {
+    "width": 1160,
+    "height": 1376,
+    "variants": [
+      {
+        "src": "/images/derived/sunflower.w480.avif",
+        "width": 480,
+        "format": "avif"
+      },
+      {
+        "src": "/images/derived/sunflower.w960.avif",
+        "width": 960,
+        "format": "avif"
+      },
+      {
+        "src": "/images/derived/sunflower.w480.webp",
+        "width": 480,
+        "format": "webp"
+      },
+      {
+        "src": "/images/derived/sunflower.w960.webp",
+        "width": 960,
+        "format": "webp"
+      }
+    ]
   }
 }

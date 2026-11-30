@@ -14,7 +14,8 @@ _(none yet)_
 _(none yet)_
 
 ## Product decisions
-- 2026-11-29 · For the free-first launch, list paid tiers and their contract prices as coming soon; keep pricing.json free of checkout CTAs. — why: The canonical copy is checked independently of the rendered plan cards, and free use needs no account or purchase. (from run_84fa3325-522)
+- 2026-11-30 · Maker chose build: Bundle the PRD-approved public-domain photo, Sunflower as PNG by Uwe W., from https://commons.wikimedia.org/wiki/File:Sunflower_as_PNG.png (verified license); p — why: The approved PRD and design already specify the demo and proof experience; the shipped markup lacks it. QA source confirms local draft, crop/progress and per-stitch review already exist, and the manual PDF test succeeded; the standard input (from run_d72175d2-ddd-qa)
+- 2026-11-30 · Keep photo-to-print and on-device drafts anonymous and free; keep the approved paid tiers and their limits, with sign-in before checkout and a clear not-connected state until the owner connects payments. — why: Free use and a real account path for the paid project features are both in the approved plan; unavailable payment credentials do not justify removing the purchase path or its entitlements. (from run_d72175d2-ddd-qa)
 
 ## Open issues
 _(none yet)_

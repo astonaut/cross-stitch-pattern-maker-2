@@ -76,3 +76,11 @@ database_id = "27a2b4d8-cf83-4229-a2bc-f33396f69eab"
 crons = ["15 2 * * *"]
 [env.preview.triggers]
 crons = ["35 2 * * *"]
+
+[[env.preview.r2_buckets]]
+binding = "PROJECTS"
+bucket_name = "stitch-2c1e6bc3-preview"
+
+[[env.production.r2_buckets]]
+binding = "PROJECTS"
+bucket_name = "stitch-2c1e6bc3-production"

@@ -1,5 +1,5 @@
-// Free-first release: no identity or billing provider is connected. A local chart
-// is never accepted by the Worker. Only a support submission writes visitor text.
+import {auth,session} from './account.mjs';
+import {planInfo,library} from './library.mjs';
 const reply=(data,status=200,headers={})=>Response.json(data,{status,headers:{'Cache-Control':'private, no-store','X-Content-Type-Options':'nosniff','Strict-Transport-Security':'max-age=31536000; includeSubDomains',...headers}});
 const fail=(error,status)=>reply({error},status);
 async function contact(req,db,preview){
@@ -24,12 +24,11 @@ export async function serveApi(request,env,path){
   const method=request.method,origin=request.headers.get('Origin');if(!['GET','HEAD'].includes(method)&&origin&&origin!==new URL(request.url).origin)return fail('invalid_origin',403);
   try{
     if(path==='/api/_site/contact'&&method==='POST')return await contact(request,env.DB,env.SHIPSITE_ENVIRONMENT==='preview');
-    if(path==='/api/auth/me'&&method==='GET')return reply({authenticated:false,plan:null,paid_until:null});
-    if(path==='/api/auth/logout'&&method==='POST')return reply({ok:true},200,{'Set-Cookie':'__Host-session=; Path=/; Max-Age=0; HttpOnly; Secure; SameSite=Lax'});
-    if(/^\/api\/auth\/google\/(start|callback)$/.test(path)&&method==='GET')return fail('google_not_connected',503);
-    if(path==='/api/pay/plan'&&method==='GET')return reply({plan:'free',authenticated:false,paid_until:null,public_sales:false});
-    if(/^\/api\/pay\/(checkout|return|webhook|billing|cancel)$/.test(path))return fail('payments_not_connected',503);
-    if(/^\/api\/(projects(?:\/[^/]+(?:\/versions(?:\/[^/]+)?)?)?|project-bundles(?:\/[^/]+)?)$/.test(path))return fail('login_required',401);
+    if ((path==='/api/auth/logout'&&method==='POST')||(/^\/api\/auth\/google\/(start|callback)$/.test(path)&&method==='GET'))return await auth(request,env,path,reply,fail);
+    if(/^\/api\/pay\/(checkout|return|webhook|portal|billing|cancel)$/.test(path))return fail('payments_not_connected',503);
+    const account=await session(request,env.DB);
+    if(['/api/auth/me','/api/pay/plan'].includes(path)&&method==='GET')return reply(await planInfo(account,env.DB));
+    if(/^\/api\/(projects|project-bundles)(\/|$)/.test(path))return await library(request,env,path,account,reply,fail);
     return fail('not_found',404);
   }catch{return fail('store_unavailable',503)}
 }
