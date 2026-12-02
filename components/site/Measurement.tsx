@@ -17,7 +17,7 @@ function install(){
   if(tags.ga4){window.dataLayer??=[];window.gtag=function(){window.dataLayer!.push(arguments)};
     window.gtag('js',new Date());window.gtag('config',tags.ga4,{send_page_view:false});
     load('https://www.googletagmanager.com/gtag/js?id='+encodeURIComponent(tags.ga4));}
-  if(tags.plausible?.src?.startsWith('https://'))load(tags.plausible.src,{'data-domain':tags.plausible.domain});
+  if(tags.plausible?.src && URL.canParse(tags.plausible.src) && new URL(tags.plausible.src).protocol==='https:')load(tags.plausible.src,{'data-domain':tags.plausible.domain});
   if(tags.clarity){const queue:unknown[][]=[];window.clarity=Object.assign((...args:unknown[])=>{queue.push(args)},{q:queue});load('https://www.clarity.ms/tag/'+encodeURIComponent(tags.clarity));}
   if(tags.cloudflare)load('https://static.cloudflareinsights.com/beacon.min.js',{'data-cf-beacon':JSON.stringify({token:tags.cloudflare})});
 }
