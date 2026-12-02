@@ -1,3 +1,4 @@
+import {paymentFact,paymentEvent} from './billing-measure.mjs';
 import Stripe from 'stripe';
 import config from '../lib/site-config.json' with {type:'json'};
 import tiers from '../lib/plan-tiers.json' with {type:'json'};
@@ -38,11 +39,11 @@ export async function billing(r,e,path,a,reply,fail){
   const s=new Stripe(key,{httpClient:Stripe.createFetchHttpClient(),maxNetworkRetries:1});
   try{
     if(hook){const signing=e.STRIPE_WEBHOOK_SECRET||get('WEBHOOK_SECRET');if(!signing)return fail('webhook_not_configured',503);let event;try{event=await s.webhooks.constructEventAsync(await r.text(),r.headers.get('stripe-signature')||'',signing,300,Stripe.createSubtleCryptoProvider())}catch{return fail('invalid_signature',400)}
-      if(event.livemode!==(e.SHIPSITE_ENVIRONMENT==='production'))return fail('invalid_mode',400);await applyEvent(s,e,event);return reply({received:true})}
+      if(event.livemode!==(e.SHIPSITE_ENVIRONMENT==='production'))return fail('invalid_mode',400);await applyEvent(s,e,event);await paymentFact(s,e,event,price=>price&&products.find(t=>bindings(e)(priceKey(t))===price));return reply({received:true})}
     let row=await e.DB.prepare('SELECT customer FROM billing_customers WHERE owner=?').bind(a.id).first();
     if(action!=='checkout'){if(!row)return redirect('/pricing/');return redirect((await s.billingPortal.sessions.create({customer:row.customer,return_url:url.origin+'/pricing/'})).url)}
     const price=get(priceKey(p)),intro=p.intro_offer&&!a.intro_used;if(!price||intro&&!get('LIBRARY_YEAR_INTRO_COUPON'))return fail('price_not_configured',503);
     if(!row){const c=await s.customers.create({metadata:{account:a.id}},{idempotencyKey:'customer:'+a.id});await e.DB.prepare('INSERT OR IGNORE INTO billing_customers VALUES(?,?)').bind(a.id,c.id).run();row=await e.DB.prepare('SELECT customer FROM billing_customers WHERE owner=?').bind(a.id).first()}
-    const checkout=await s.checkout.sessions.create({mode:'subscription',customer:row.customer,client_reference_id:a.id,line_items:[{price,quantity:1}],...(intro?{discounts:[{coupon:get('LIBRARY_YEAR_INTRO_COUPON')}]}:{}),subscription_data:{metadata:{account:a.id,plan:p.id}},success_url:url.origin+'/api/pay/return?session_id={CHECKOUT_SESSION_ID}',cancel_url:url.origin+'/pricing/'});return redirect(checkout.url);
+    const checkout=await s.checkout.sessions.create({mode:'subscription',customer:row.customer,client_reference_id:a.id,line_items:[{price,quantity:1}],...(intro?{discounts:[{coupon:get('LIBRARY_YEAR_INTRO_COUPON')}]}:{}),subscription_data:{metadata:{account:a.id,plan:p.id}},success_url:url.origin+'/api/pay/return?session_id={CHECKOUT_SESSION_ID}',cancel_url:url.origin+'/pricing/'});await paymentEvent(e,'checkout_start',p,checkout.id,{where:'pricing',first_year:!!intro});return redirect(checkout.url);
   }catch(err){if(err instanceof Stripe.errors.StripeError)return reply({error:'payment_provider_failed',upstream_status:err.statusCode??null},502);throw err}
 }

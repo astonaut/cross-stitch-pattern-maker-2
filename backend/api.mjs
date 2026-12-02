@@ -1,3 +1,4 @@
+import {receiveEvent} from './events.mjs';
 import {billing} from './billing.mjs';
 import {auth,session} from './account.mjs';
 import {planInfo,library} from './library.mjs';
@@ -24,6 +25,7 @@ async function contact(req,db,preview){
 export async function serveApi(request,env,path){
   const method=request.method,origin=request.headers.get('Origin');if(!['GET','HEAD'].includes(method)&&origin&&origin!==new URL(request.url).origin)return fail('invalid_origin',403);
   try{
+    if(path==='/api/_site/events')return await receiveEvent(request,env,reply,fail);
     if(path==='/api/_site/contact'&&method==='POST')return await contact(request,env.DB,env.SHIPSITE_ENVIRONMENT==='preview');
     if ((path==='/api/auth/logout'&&method==='POST')||(/^\/api\/auth\/google\/(start|callback)$/.test(path)&&method==='GET'))return await auth(request,env,path,reply,fail);
     if(/^\/api\/pay\/(checkout|return|webhook|portal|billing|cancel)$/.test(path))return await billing(request,env,path,path.endsWith('/webhook')?null:await session(request,env.DB),reply,fail);
@@ -33,4 +35,4 @@ export async function serveApi(request,env,path){
     return fail('not_found',404);
   }catch{return fail('store_unavailable',503)}
 }
-export async function cleanExpired(db){await db.batch([db.prepare('DELETE FROM rate_windows WHERE expires_at < ?').bind(Date.now()),db.prepare("DELETE FROM shipsite_contact_messages WHERE closed_at IS NOT NULL AND closed_at < ? AND legal_hold=0").bind(new Date(Date.now()-90*86400000).toISOString())])}
+export async function cleanExpired(db){await db.batch([db.prepare("DELETE FROM shipsite_events WHERE occurred_at < ?").bind(new Date(Date.now()-90*86400000).toISOString()),db.prepare('DELETE FROM rate_windows WHERE expires_at < ?').bind(Date.now()),db.prepare("DELETE FROM shipsite_contact_messages WHERE closed_at IS NOT NULL AND closed_at < ? AND legal_hold=0").bind(new Date(Date.now()-90*86400000).toISOString())])}
