@@ -22,6 +22,7 @@ export async function collectEvent(request, db, reply, fail) {
   if (!browserNames.has(e?.name) || typeof e.path !== 'string' || !/^\/(?!\/)[a-z0-9/_-]{0,240}$/i.test(e.path)) return fail('invalid_event',400);
   // Only coarse instrumentation fields; never store arbitrary user input.
   const props = {};
+  if(e.name==='page_view' && e.props?.entrance===true) props.entrance=true;
   for (const key of ['format','tool','stage','reason']) {
     const v=e.props?.[key];
     if (typeof v === 'string' && /^[a-z0-9_-]{1,40}$/i.test(v)) props[key]=v;

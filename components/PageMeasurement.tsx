@@ -24,8 +24,9 @@ function loadTags() {
   }
   if(tags.clarity&&!w.clarity){w.clarity=function(){(w.clarity!.q??=[]).push(arguments)};add('clarity','https://www.clarity.ms/tag/'+encodeURIComponent(tags.clarity))}
   if(tags.cloudflare)add('cf','https://static.cloudflareinsights.com/beacon.min.js',{'data-cf-beacon':JSON.stringify({token:tags.cloudflare})});
-  if(tags.plausible?.src.startsWith('https://')){w.plausible??=function(){(w.plausible!.q??=[]).push(arguments)};add('plausible',tags.plausible.src,{'data-domain':tags.plausible.domain})}
+  if(tags.plausible?.src && URL.canParse(tags.plausible.src) && new URL(tags.plausible.src).protocol === 'https:'){w.plausible??=function(){(w.plausible!.q??=[]).push(arguments)};add('plausible',tags.plausible.src,{'data-domain':tags.plausible.domain})}
 }
+let viewedDocument = false;
 export default function PageMeasurement() {
   useEffect(loadTags,[]);
   const path = usePathname();
@@ -34,7 +35,10 @@ export default function PageMeasurement() {
     const visible = () => {
       if (sent || document.visibilityState !== 'visible') return;
       sent = true;
-      reportEvent('page_view');
+      const navigation = performance.getEntriesByType('navigation')[0] as PerformanceNavigationTiming | undefined;
+      const entrance = !viewedDocument && navigation?.type !== 'reload' && (!document.referrer || new URL(document.referrer).host !== location.host);
+      viewedDocument = true;
+      reportEvent('page_view', entrance ? {entrance: true} : {});
       if (path?.replace(/\/$/,'') === '/pricing') reportEvent('pricing_view');
     };
     const frame = requestAnimationFrame(visible);
