@@ -10,3 +10,9 @@
 
 .sample-proof i{display:inline-block;width:1em;height:1em;border:1px solid currentColor;vertical-align:middle}.instrument .primary[aria-disabled=true]:hover{background:#ebe7de;color:#494338}
 .cleanup-detail,.cleanup-detail>div{display:flex;align-items:center;justify-content:center;gap:12px}.cleanup-detail{margin:8px 0;flex-wrap:wrap;font-size:.8rem;line-height:1.35}.cleanup-detail span{display:grid;text-align:center}.cleanup-detail figcaption{text-align:left}
+/* Give the side-by-side quotes room for readable plan details. */
+.container:has(>#plans){max-width:1480px}
+#plans .tiers article{padding-inline:clamp(16px,1.4vw,22px)}
+#plans .tiers article p:not(.price){font-size:1rem;max-width:68ch}
+#plans .tiers+a{display:inline-block;margin-top:1rem}
+@media(min-width:731px) and (max-width:1160px){#plans .tiers{grid-template-columns:1fr}#plans .tiers article{display:grid;grid-template-columns:minmax(12rem,1fr) 2fr}#plans .tiers article[hidden]{display:none}#plans .tiers article p:not(.price){grid-column:2}}
