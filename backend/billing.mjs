@@ -1,3 +1,4 @@
+import {eventRow} from './events.mjs';
 import Stripe from 'stripe';
 import config from '../lib/site-config.json' with {type:'json'};
 import tiers from '../lib/plan-tiers.json' with {type:'json'};
@@ -43,6 +44,6 @@ export async function billing(r,e,path,a,reply,fail){
     if(action!=='checkout'){if(!row)return redirect('/pricing/');return redirect((await s.billingPortal.sessions.create({customer:row.customer,return_url:url.origin+'/pricing/'})).url)}
     const price=get(priceKey(p)),intro=p.intro_offer&&!a.intro_used;if(!price||intro&&!get('LIBRARY_YEAR_INTRO_COUPON'))return fail('price_not_configured',503);
     if(!row){const c=await s.customers.create({metadata:{account:a.id}},{idempotencyKey:'customer:'+a.id});await e.DB.prepare('INSERT OR IGNORE INTO billing_customers VALUES(?,?)').bind(a.id,c.id).run();row=await e.DB.prepare('SELECT customer FROM billing_customers WHERE owner=?').bind(a.id).first()}
-    const checkout=await s.checkout.sessions.create({mode:'subscription',customer:row.customer,client_reference_id:a.id,line_items:[{price,quantity:1}],...(intro?{discounts:[{coupon:get('LIBRARY_YEAR_INTRO_COUPON')}]}:{}),subscription_data:{metadata:{account:a.id,plan:p.id}},success_url:url.origin+'/api/pay/return?session_id={CHECKOUT_SESSION_ID}',cancel_url:url.origin+'/pricing/'});return redirect(checkout.url);
+    await eventRow(e.DB,'checkout_start','/pricing/',{plan:p.id}).run();const checkout=await s.checkout.sessions.create({mode:'subscription',customer:row.customer,client_reference_id:a.id,line_items:[{price,quantity:1}],...(intro?{discounts:[{coupon:get('LIBRARY_YEAR_INTRO_COUPON')}]}:{}),subscription_data:{metadata:{account:a.id,plan:p.id}},success_url:url.origin+'/api/pay/return?session_id={CHECKOUT_SESSION_ID}',cancel_url:url.origin+'/pricing/'});await eventRow(e.DB,'checkout','/pricing/',{plan:p.id}).run();return redirect(checkout.url);
   }catch(err){if(err instanceof Stripe.errors.StripeError)return reply({error:'payment_provider_failed',upstream_status:err.statusCode??null},502);throw err}
 }
