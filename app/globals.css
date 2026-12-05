@@ -16,8 +16,8 @@
 #plans .tiers article p:not(.price){font-size:1rem;max-width:68ch}
 #plans .tiers+a{display:inline-block;margin-top:1rem}
 @media(min-width:731px) and (max-width:1160px){#plans .tiers{grid-template-columns:1fr}#plans .tiers article{display:grid;grid-template-columns:minmax(12rem,1fr) 2fr}#plans .tiers article[hidden]{display:none}#plans .tiers article p:not(.price){grid-column:2}}
-@media(max-width:740px){
-  .dropzone:not(.loaded) .picker{background:var(--berry);color:white}
-  .dropzone:not(.loaded) .picker:hover{background:#671334}
-  .dropzone:not(.loaded) .picker:active{background:#481027}
-}
+.dropzone:not(.loaded) .picker{background:var(--berry);color:white}
+.dropzone:not(.loaded) .picker:hover{background:#671334}
+.dropzone:not(.loaded) .picker:active{background:#481027}
+.tool-close{margin-top:var(--section)}
+.tool-close .bodyAction:hover{color:white}
