@@ -113,6 +113,22 @@
       }
     ]
   },
+  "/images/sunflower-proof.png": {
+    "width": 700,
+    "height": 830,
+    "variants": [
+      {
+        "src": "/images/derived/sunflower-proof.w480.avif",
+        "width": 480,
+        "format": "avif"
+      },
+      {
+        "src": "/images/derived/sunflower-proof.w480.webp",
+        "width": 480,
+        "format": "webp"
+      }
+    ]
+  },
   "/images/sunflower.png": {
     "width": 1160,
     "height": 1376,

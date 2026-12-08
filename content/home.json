@@ -18,7 +18,7 @@
       "steps": [
         {
           "title": "Work from the fabric",
-          "body": "Enter the finished width in inches and the fabric count in stitches per inch. Five inches on 14-count Aida gives you 70 stitches across when you work one cross per square. The height follows the crop."
+          "body": "Enter the finished width in inches and the fabric count in stitches per inch. Five inches on 14-count Aida gives you 70 stitches across when you work one cross per square. The height follows the crop. For the finished size in inches, divide each stitch dimension by the fabric count."
         },
         {
           "title": "Budget your colors",
@@ -29,7 +29,7 @@
     {
       "id": "cleanup",
       "title": "Review individual stitches",
-      "body": "A lone stitch might be a speck in the background or the glint in an eye. The tool suggests a neighboring shade but leaves the decision to you.",
+      "body": "A lone stitch might be a speck in the background or the glint in an eye. The tool suggests a neighboring shade but leaves the decision to you. Scattered single-color squares like these are called confetti stitches.",
       "steps": [
         {
           "title": "Find the square",
@@ -37,14 +37,14 @@
         },
         {
           "title": "Keep or replace the thread",
-          "body": "Accept replaces just that square; Skip keeps its thread. Undo takes back the last decision. Switch to the color preview to see whether the feature still reads at a distance."
+          "body": "Accept replaces just that square; Skip keeps its thread. Undo takes back the last decision. You can undo cleanup if a highlight disappears. Switch to the color preview to see whether the feature still reads at a distance."
         }
       ]
     },
     {
       "id": "printing",
       "title": "Read the paper chart",
-      "body": "Download the PDF when the grid looks right. It includes your accepted changes, not suggestions you skipped or undid.",
+      "body": "Download the PDF when the grid looks right. It includes your accepted changes, not suggestions you skipped or undid. On the printable chart, the symbol legend pairs each mark with one of your floss codes.",
       "steps": [
         {
           "title": "Find your place on paper",
