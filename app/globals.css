@@ -35,3 +35,5 @@
 .stitch-guide.illustrated{max-width:none}.illustrated section{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);gap:clamp(24px,5vw,72px);align-items:center}
 .guide-photo,.guide-proof{display:block;margin:0;width:100%;height:clamp(260px,28vw,380px);object-fit:cover}.guide-proof img{width:100%;height:100%;object-fit:contain;image-rendering:pixelated}
 @media(max-width:740px){.illustrated section{grid-template-columns:1fr;gap:16px}.guide-photo,.guide-proof{height:250px}}
+
+.guide-detail > img:last-child{display:block;width:100%;height:auto;margin-top:8px}

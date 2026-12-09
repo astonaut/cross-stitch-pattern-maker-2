@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="152" viewBox="0 0 560 152">
+  <rect width="560" height="152" fill="#faf7ef"/>
+  <g transform="translate(42 25)" stroke="#817764" fill="#fffef9">
+    <rect width="180" height="102"/><path d="M36 0v102m36-102v102m36-102v102m36-102v102M0 34h180M0 68h180"/>
+  </g>
+  <g font-family="monospace" font-size="23" fill="#403a32" text-anchor="middle">
+    <text x="60 96 132 168 204" y="50">AABAA</text><text x="60 96 132 168 204" y="84">ABBBA</text><text x="60 96 132 168 204" y="118">AABAA</text>
+  </g>
+  <path d="M254 76h38m-9-9 9 9-9 9" stroke="#817764" stroke-width="2" fill="none"/>
+  <g font-family="sans-serif" font-size="23" fill="#403a32"><text x="330" y="62">A</text><text x="330" y="109">B</text><text x="402" y="62">DMC 310</text><text x="402" y="109">DMC 321</text></g>
+  <circle cx="374" cy="54" r="10" fill="#161616"/><circle cx="374" cy="101" r="10" fill="#bf2543"/>
+</svg>
