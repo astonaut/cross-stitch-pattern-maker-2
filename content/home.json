@@ -13,16 +13,16 @@
   "sections": [
     {
       "id": "sizing",
-      "title": "Size your design",
-      "body": "Choose the part of the photo you want to stitch. Open Adjust crop to enlarge the subject and move it into the frame before counting squares.",
-      "steps": [
+      "title": "What changes when you switch fabric?",
+      "body": "Choose the part of the photo you want to stitch. Open Adjust crop to enlarge the subject and move it into the frame before counting squares. Aida count tells you how many squares fit in an inch. If you work one cross per square, a higher count makes each stitch smaller. You can keep the same chart or keep the same finished width.",
+      "items": [
         {
-          "title": "Work from the fabric",
-          "body": "Enter the finished width in inches and the fabric count in stitches per inch. Five inches on 14-count Aida gives you 70 stitches across when you work one cross per square. The height follows the crop. For the finished size in inches, divide each stitch dimension by the fabric count."
+          "title": "Keep the chart: 70 stitches on 14-count vs. 18-count Aida",
+          "body": "Divide the number of stitches across by the fabric count. On 14-count Aida, 70 ÷ 14 gives you 5 inches. On 18-count Aida, 70 ÷ 18 gives you about 3.89 inches. The same design ends up just over an inch narrower."
         },
         {
-          "title": "Budget your colors",
-          "body": "Start with the default limit of 16 thread colors. Lower it for a bold silhouette; raise it if two shades in a pet’s coat blend together. The chart uses fewer colors if the photo needs fewer."
+          "title": "Keep the width: 5 inches takes 70 or 90 stitches",
+          "body": "For a 5-inch design, multiply 5 by the fabric count. That gives you 70 stitches across on 14-count Aida or 90 on 18-count. [Choose a photo](#main-content) in the photo to cross stitch pattern maker above. Set Finished width to 5 inches, enter your fabric count and select **Make my pattern** to generate the chart. The height follows your crop. Start with the default limit of 16 thread colors. Lower it for a bold silhouette; raise it if two shades in a pet’s coat blend together. The chart uses fewer colors if the photo needs fewer."
         }
       ]
     },
