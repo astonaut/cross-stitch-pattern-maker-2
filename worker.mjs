@@ -111,14 +111,35 @@ export function cacheControlFor(pathname, status) {
   return (status === 200 || status === 304) && (pathname.startsWith("/_next/static/") || pathname.startsWith("/__shipsite/static/")) ? "public, max-age=31536000, immutable" : null;
 }
 
+const movedPages = new Map([
+  ["/", "/"], ["/index.html", "/"],
+  ["/pricing", "/pricing/"], ["/pricing/", "/pricing/"], ["/pricing/index.html", "/pricing/"],
+  ["/sitemap.xml", "/sitemap.xml"]
+]);
+
 export default {
   async scheduled(_event,env,ctx){ctx.waitUntil(cleanExpired(env.DB))},
   async fetch(request, env) {
+    const url = new URL(request.url);
+    const readOnly = request.method === "GET" || request.method === "HEAD";
+    const restoreDraft = url.pathname === "/" && url.searchParams.get("restore") === "1";
+    if (readOnly && !restoreDraft) {
+      const destination = movedPages.get(url.pathname);
+      if (destination) {
+        return new Response(null, {status:301, headers:{
+          Location:"https://crossstitchpad.com" + destination, "Cache-Control":"public, max-age=300",
+          "Referrer-Policy":"no-referrer", "X-Shipsite-Worker-Version":env.CF_VERSION_METADATA.id
+        }});
+      }
+      if (url.pathname === "/robots.txt") {
+        return new Response(request.method === "HEAD" ? null : "User-agent: *\nAllow: /\nSitemap: https://crossstitchpad.com/sitemap.xml\n",
+          {headers:{"Content-Type":"text/plain; charset=utf-8"}});
+      }
+    }
     const secureUrl = httpsRedirectFor(request.url);
     if (secureUrl) return new Response(null, { status: httpsRedirectStatus(request.method), headers: { Location: secureUrl, "Cache-Control": "public, max-age=3600" } });
-    const url = new URL(request.url);
     if (url.pathname.startsWith('/api/')) return serveApi(request, env, url.pathname);
-    if (['GET','HEAD'].includes(request.method) && ['/about','/pricing','/privacy','/terms','/contact'].includes(url.pathname)) {url.pathname+='/';return new Response(null,{status:308,headers:{Location:url.href,...(env.SHIPSITE_ENVIRONMENT==='preview'?{'X-Robots-Tag':'noindex, nofollow'}:{})}})}
+    if (readOnly && ['/about','/privacy','/terms','/contact'].includes(url.pathname)) {url.pathname+='/';return new Response(null,{status:308,headers:{Location:url.href,...(env.SHIPSITE_ENVIRONMENT==='preview'?{'X-Robots-Tag':'noindex, nofollow'}:{})}})}
     const response = await env.ASSETS.fetch(request);
     const headers = new Headers(response.headers);
     const cacheControl = cacheControlFor(new URL(request.url).pathname, response.status);
@@ -132,7 +153,8 @@ export default {
     // names an honest type and the 404 stays diagnosable as a 404.
     if (!headers.has("Content-Type")) headers.set("Content-Type", "text/plain; charset=utf-8");
     const preview = env.SHIPSITE_ENVIRONMENT === "preview";
-    if (preview) headers.set("X-Robots-Tag","noindex, nofollow");
+    if (preview || restoreDraft) headers.set("X-Robots-Tag","noindex, nofollow");
+    if (restoreDraft) headers.set("Cache-Control","private, no-store");
     headers.set("Content-Security-Policy", `base-uri 'self'; object-src 'none'; frame-src 'self' https://www.youtube-nocookie.com; frame-ancestors ${preview ? "https://shipsite.ai https://www.shipsite.ai" : "'none'"}; form-action 'self' https://accounts.google.com https://connect.stripe.com`);
     headers.set("Strict-Transport-Security", "max-age=31536000; includeSubDomains; preload");
     headers.set("X-Content-Type-Options", "nosniff");
